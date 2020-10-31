@@ -3,3 +3,6 @@
 2.重新
 `yarn add sqlite3`
 即可乖乖下载
+
+缓存清除命令：
+`npm cache clear -f`
